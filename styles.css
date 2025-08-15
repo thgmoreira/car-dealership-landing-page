@@ -1,0 +1,135 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+}
+
+/* Header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background: #000;
+}
+
+header img {
+    height: 50px;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Container principal */
+.container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 0;
+}
+
+.list {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.item {
+    min-width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.car-img img {
+    width: 80%;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+}
+
+.content {
+    padding: 20px;
+}
+
+.information {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    background: #000;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.information:hover {
+    background: #333;
+}
+
+/* Arrows */
+.arrows {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.arrows button {
+    background: rgba(0, 0, 0, 0.5);
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    pointer-events: all;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.arrows button:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.arrows img {
+    width: 24px;
+    height: 24px;
+}
+
+#prev img {
+    transform: rotate(180deg);
+}
+
+/* Progress Bar */
+.progress-bar {
+    width: 200px;
+    height: 5px;
+    background: rgba(0, 0, 0, 0.1);
+    margin: 30px auto 0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    width: 0%;
+    background: #000;
+    transition: width 5s linear;
+}
